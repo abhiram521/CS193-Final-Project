@@ -39,3 +39,8 @@ SpotifyMusicAnalyzer/
 │       └── ListeningRecord.java  # Data model representing individual track plays
 └── data/
     └── sample-history.csv        # Sample dataset used for testing and validation
+
+
+
+
+Link to the video: https://youtu.be/qp2-8MWGilM
